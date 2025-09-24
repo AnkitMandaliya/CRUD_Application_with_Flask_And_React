@@ -1,0 +1,14 @@
+.user-card {
+  width: 18rem;
+  margin-bottom: 1rem;
+}
+.user-avatar {
+  height: 180px;
+  object-fit: cover;
+  background-color: #e9ecef;
+}
+.card-header {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
